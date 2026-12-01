@@ -23,10 +23,10 @@ I work on data analysis, visualization and AI projects during my studies, and bu
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mischhart-bsc/Seismic-Tsunami-Risk-Assessment">
-        <img src="assets/seismic-tsunami.png" alt="Pacific Ring of Fire: earthquakes, tsunami events and plate boundaries" width="100%">
+        <img src="assets/seismic-tsunami.png" alt="Pacific-centred map of 782 large earthquakes: black triangles mark tsunami events, lines show convergent, divergent and transform plate boundaries" width="100%">
       </a>
       <h3><a href="https://github.com/mischhart-bsc/Seismic-Tsunami-Risk-Assessment">🌊 Seismic &amp; Tsunami Risk Assessment</a></h3>
-      Where do tsunami-generating earthquakes happen? A colour-blind-safe geovisualization of 782 large earthquakes and plate boundaries, with project report and presentation.<br><br>
+      Where do tsunami-generating earthquakes happen? A colour-blind-safe geovisualization of 782 large earthquakes and plate boundaries. It also uncovers a data-source break in 2013 that makes the strongest correlations artefacts.<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/GeoPandas-139C5A?logo=pandas&logoColor=white" alt="GeoPandas">
       <img src="https://img.shields.io/badge/Data%20Visualization-555" alt="Data Visualization">
