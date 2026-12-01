@@ -23,10 +23,10 @@ I work on data analysis, visualization and AI projects during my studies, and bu
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mischhart-bsc/Seismic-Tsunami-Risk-Assessment">
-        <img src="assets/seismic-tsunami.png" alt="Pacific-centred map of 782 large earthquakes: black triangles mark tsunami events, lines show convergent, divergent and transform plate boundaries" width="100%">
+        <img src="assets/seismic-tsunami.png" alt="Pacific Ring of Fire: earthquakes, tsunami events and plate boundaries" width="100%">
       </a>
       <h3><a href="https://github.com/mischhart-bsc/Seismic-Tsunami-Risk-Assessment">🌊 Seismic &amp; Tsunami Risk Assessment</a></h3>
-      Where do tsunami-generating earthquakes happen? A colour-blind-safe geovisualization of 782 large earthquakes and plate boundaries. It also uncovers a data-source break in 2013 that makes the strongest correlations artefacts.<br><br>
+      Where do tsunami-generating earthquakes happen? A colour-blind-safe geovisualization of 782 large earthquakes and plate boundaries, with project report and presentation.<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/GeoPandas-139C5A?logo=pandas&logoColor=white" alt="GeoPandas">
       <img src="https://img.shields.io/badge/Data%20Visualization-555" alt="Data Visualization">
@@ -86,6 +86,18 @@ I work on data analysis, visualization and AI projects during my studies, and bu
       <img src="https://img.shields.io/badge/Agentic%20AI-555" alt="Agentic AI">
       <img src="https://img.shields.io/badge/Local%20LLM-555" alt="Local LLM">
       <img src="https://img.shields.io/badge/EDA-555" alt="EDA">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/mischhart-bsc/machine-learning">
+        <img src="assets/machine-learning.png" alt="Machine learning projects: regression optimizers, MLP decision regions and a PCA density plot of solar spectra" width="100%">
+      </a>
+      <h3><a href="https://github.com/mischhart-bsc/machine-learning">🧠 Machine Learning</a></h3>
+      Three introductory projects with the core algorithms written from scratch: ridge regression and kNN for used-motorcycle prices, a multi-layer perceptron for wine quality, and PCA, K-Means and Gaussian mixtures on about 790,000 solar spectra from NASA's IRIS mission.<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
+      <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white" alt="NumPy">
     </td>
   </tr>
 </table>
