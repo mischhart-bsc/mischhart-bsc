@@ -32,14 +32,14 @@ I work on data analysis, visualization and AI projects during my studies, and bu
       <img src="https://img.shields.io/badge/Data%20Visualization-555" alt="Data Visualization">
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mischhart-bsc/Covid-19-Spread-World-Map">
-        <img src="assets/covid-map.png" alt="World map of Covid-19 cases per 100,000 inhabitants in January 2022" width="100%">
+      <a href="https://github.com/mischhart-bsc/covid-19-spread-world-map">
+        <img src="assets/covid-map.png" alt="World map of new Covid-19 cases per 100,000 inhabitants in January 2022 from the interactive dashboard" width="100%">
       </a>
-      <h3><a href="https://github.com/mischhart-bsc/Covid-19-Spread-World-Map">🦠 Covid-19 Spread World Map</a></h3>
-      Interactive dashboard of the pandemic from 2020 to 2026: world map with time slider, hotspot timeline and colour-vision modes.<br><br>
+      <h3><a href="https://github.com/mischhart-bsc/covid-19-spread-world-map">🦠 Covid-19 Spread World Map</a></h3>
+      A one-page website with an interactive dashboard on how COVID-19 spread, January 2020 to February 2026: world map with time slider and play button, country timeline, six metrics and colour-vision modes, plus an analysis of spatial spread.<br><br>
       <img src="https://img.shields.io/badge/Dash-008DE4?logo=plotly&logoColor=white" alt="Dash">
       <img src="https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white" alt="Plotly">
-      <img src="https://img.shields.io/badge/Data%20Visualization-555" alt="Data Visualization">
+      <img src="https://img.shields.io/badge/GeoPandas-139C5A?logo=pandas&logoColor=white" alt="GeoPandas">
     </td>
   </tr>
   <tr>
