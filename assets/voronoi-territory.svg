@@ -2,8 +2,8 @@
 <style>text{font-family:Helvetica,Arial,sans-serif}</style>
 <rect width="100%" height="100%" rx="10" fill="#0b0f16"/>
 <g transform="translate(20,20)">
-<polygon points="0.0,0.0 529.5,0.0 529.5,420.0 0.0,420.0" fill="#4584b6" stroke="#0b0f16" stroke-width="3" stroke-linejoin="round"/>
-<polygon points="529.5,0.0 620.0,0.0 620.0,420.0 529.5,420.0" fill="#e34c26" stroke="#0b0f16" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="0.0,0.0 529.6,0.0 529.6,420.0 0.0,420.0" fill="#4584b6" stroke="#0b0f16" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="529.6,0.0 620.0,0.0 620.0,420.0 529.6,420.0" fill="#e34c26" stroke="#0b0f16" stroke-width="3" stroke-linejoin="round"/>
 <text x="265" y="210" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">Python</text><text x="265" y="234" text-anchor="middle" fill="#ffffff" font-size="18" opacity=".9">85.4%</text>
 <text x="575" y="210" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">HTML</text><text x="575" y="226" text-anchor="middle" fill="#ffffff" font-size="10" opacity=".9">14.6%</text>
 </g>
