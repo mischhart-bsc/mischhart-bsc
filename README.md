@@ -15,8 +15,6 @@
 
 I work on data analysis, visualization and AI projects during my studies, and build web projects on the side.
 
-<img src="assets/metro.svg" alt="Metro map of my projects" width="100%">
-
 ---
 
 ## 🚀 Featured projects

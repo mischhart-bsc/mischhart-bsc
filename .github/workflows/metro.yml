@@ -1,26 +1,21 @@
 name: Metro map
 
 on:
-  schedule:
-    - cron: "23 3 * * *"   # daily, UTC
   workflow_dispatch:        # "Run workflow" button
   push:
     branches: [main]
-    paths: ["scripts/metro.py", ".github/workflows/metro.yml"]
+    paths: [".github/scripts/metro.py", ".github/workflows/metro.yml"]
 
 permissions:
   contents: write
-
-concurrency:
-  group: metro-map
 
 jobs:
   draw:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Draw the map
-        run: python3 scripts/metro.py
+      - name: Draw
+        run: python3 .github/scripts/metro.py
         env:
           GH_USER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -30,6 +25,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/metro.svg
           git diff --cached --quiet && exit 0
-          git commit -m "Update metro map"
-          git pull --rebase
-          git push
+          git commit -m "Update metro"
+          # The other workflows may push at the same moment, so retry.
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
