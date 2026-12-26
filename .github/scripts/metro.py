@@ -7,7 +7,10 @@ USER = os.environ.get("GH_USER", "mischhart-bsc")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT = "assets/metro.svg"
 MAX_LINES, MAX_STOPS = 6, 4
-COLORS = ["#4cc9f0", "#f77f00", "#80ed99", "#f72585", "#ffd166", "#b794f4"]
+# Same colour for a language in all three graphics.
+LANG_COLORS = {"Python": "#4cc9f0", "Jupyter Notebook": "#f77f00", "HTML": "#f72585",
+               "TypeScript": "#b794f4", "JavaScript": "#ffd166", "OpenSCAD": "#80ed99"}
+FALLBACK = "#9ca3af"
 
 
 def get(url, auth=True):
@@ -70,7 +73,7 @@ def render(lines, avatar):
         offset = (rows - len(group_)) * gap / 2
         for j, (lang, total, names) in enumerate(group_):
             i = j * 2 + side
-            y, c = top + offset + gap * j, COLORS[i % len(COLORS)]
+            y, c = top + offset + gap * j, LANG_COLORS.get(lang, FALLBACK)
             path = (f"M{flip(40)} {y} H{flip(430)} "
                     f"C{flip(490)} {y} {flip(480)} {mid} {hub} {mid}")
             s.append(f'<path id="l{i}" d="{path}" fill="none" stroke="{c}" stroke-width="7" stroke-linecap="round"/>')

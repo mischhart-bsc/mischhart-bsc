@@ -2,14 +2,12 @@
 """Animated network of your public repos. Size = stars, links = shared topic or language."""
 import json, math, os, random, sys, zlib
 from html import escape
-from planets import USER, fetch_avatar, fetch_repos, short
+from planets import LANG_COLORS as COLORS, USER, fetch_avatar, fetch_repos, short
 
 OUT = "assets/project-map.svg"
 MAX_NODES = 18
 W, H = 960, 600
 CX, CY = W / 2, 335
-COLORS = {"Python": "#4cc9f0", "Jupyter Notebook": "#f77f00", "HTML": "#f72585",
-          "TypeScript": "#b794f4", "JavaScript": "#ffd166", "Java": "#80ed99"}
 GREY = "#9ca3af"
 
 
@@ -77,7 +75,7 @@ def layout(repos, edges):
             if d < 95:
                 p[0], p[1] = CX + dx / d * 95, CY + dy / d * 95
             p[0] = min(max(p[0], 80), W - 80)
-            p[1] = min(max(p[1], 110), H - 55)
+            p[1] = min(max(p[1], 110), H - 75)
     return pos
 
 

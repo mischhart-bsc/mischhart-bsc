@@ -7,7 +7,10 @@ USER = os.environ.get("GH_USER", "mischhart-bsc")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT = "assets/planets.svg"
 MAX_LINES, MAX_STOPS = 5, 4
-COLORS = ["#4cc9f0", "#f77f00", "#80ed99", "#f72585", "#ffd166", "#b794f4"]
+# Same colour for a language in all three graphics.
+LANG_COLORS = {"Python": "#4cc9f0", "Jupyter Notebook": "#f77f00", "HTML": "#f72585",
+               "TypeScript": "#b794f4", "JavaScript": "#ffd166", "OpenSCAD": "#80ed99"}
+FALLBACK = "#9ca3af"
 
 
 def get(url, auth=True):
@@ -68,7 +71,7 @@ def render(lines, avatar):
     s.append('<text x="32" y="66" fill="#9ca3af" font-size="13">One orbit per language, one planet per project</text>')
     legend_x = 32
     for i, (lang, total, names) in enumerate(lines):
-        rx, ry, c = 132 + i * 66, 84 + i * 39, COLORS[i % len(COLORS)]
+        rx, ry, c = 132 + i * 66, 84 + i * 39, LANG_COLORS.get(lang, FALLBACK)
         path = f"M{cx - rx} {cy} a{rx} {ry} 0 1 1 {2 * rx} 0 a{rx} {ry} 0 1 1 {-2 * rx} 0"
         s.append(f'<path d="{path}" fill="none" stroke="{c}" stroke-width="1.2" opacity="0.4"/>')
         dur = 36 + i * 14
